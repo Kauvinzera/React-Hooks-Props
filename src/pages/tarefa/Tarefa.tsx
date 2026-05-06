@@ -19,7 +19,7 @@ function Tarefa() {
       <h3>{tarefa}</h3>
       <p>Conclua a tarefa</p>
       <button onClick={() => setCompleto(!completo)}>{
-        completo ? "Não Concluído" : "Concluído"
+        completo ? "Reverter" : "Concluído"
         }</button>
     </div>
   )
